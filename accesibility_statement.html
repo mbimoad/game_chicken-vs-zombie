@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chickanuck - Accessibility Statement</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+        
+        :root {
+            --primary: #ff6b6b;
+            --secondary: #4ecdc4;
+            --dark: #292f36;
+            --light: #f7fff7;
+            --accent: #ffe66d;
+            --green: #6bd425;
+        }
+        
+        body {
+            background-color: var(--dark);
+            color: var(--light);
+            font-family: 'Press Start 2P', cursive;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(107, 212, 37, 0.1) 0%, transparent 20%),
+                radial-gradient(circle at 90% 80%, rgba(255, 107, 107, 0.1) 0%, transparent 20%);
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .container::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--green), var(--secondary));
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            position: relative;
+        }
+        
+        h1 {
+            color: var(--accent);
+            font-size: 2rem;
+            margin-bottom: 10px;
+            text-shadow: 3px 3px 0 var(--green);
+        }
+        
+        h2 {
+            color: var(--secondary);
+            font-size: 1.3rem;
+            margin-top: 30px;
+            border-bottom: 2px dashed var(--secondary);
+            padding-bottom: 5px;
+        }
+        
+        h3 {
+            color: var(--primary);
+            font-size: 1rem;
+            margin-top: 20px;
+        }
+        
+        p, li {
+            font-size: 0.8rem;
+            margin-bottom: 15px;
+        }
+        
+        ul {
+            padding-left: 20px;
+        }
+        
+        li {
+            margin-bottom: 10px;
+            position: relative;
+        }
+        
+        li::before {
+            content: "•";
+            color: var(--green);
+            position: absolute;
+            left: -15px;
+        }
+        
+        .highlight {
+            color: var(--accent);
+        }
+        
+        .section {
+            background-color: rgba(41, 47, 54, 0.7);
+            border: 1px solid rgba(107, 212, 37, 0.3);
+            border-radius: 5px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        
+        .section:hover {
+            border-color: var(--primary);
+            transition: border-color 0.3s ease;
+        }
+        
+        .pixel-divider {
+            height: 8px;
+            background: repeating-linear-gradient(
+                45deg,
+                var(--green),
+                var(--green) 2px,
+                var(--secondary) 2px,
+                var(--secondary) 4px
+            );
+            margin: 20px 0;
+            border: none;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.7rem;
+            color: rgba(247, 255, 247, 0.6);
+        }
+        
+        .conformance-badge {
+            background-color: var(--green);
+            color: var(--dark);
+            padding: 8px 12px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            display: inline-block;
+            margin: 10px 0;
+            border: 2px solid var(--accent);
+        }
+        
+        .commitment-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .commitment-card {
+            background-color: rgba(107, 212, 37, 0.1);
+            border: 1px solid var(--green);
+            border-radius: 5px;
+            padding: 15px;
+            text-align: center;
+        }
+        
+        .commitment-card h4 {
+            color: var(--accent);
+            font-size: 0.8rem;
+            margin: 0 0 10px 0;
+        }
+        
+        .commitment-card p {
+            font-size: 0.7rem;
+            margin: 0;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.5rem;
+            }
+            
+            h2 {
+                font-size: 1.1rem;
+            }
+            
+            .container {
+                padding: 15px;
+            }
+            
+            .commitment-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* Pixel art decoration */
+        .pixel-art {
+            position: absolute;
+            opacity: 0.1;
+            z-index: -1;
+        }
+        
+        .pixel-art.top-left {
+            top: 50px;
+            left: 20px;
+            width: 50px;
+            height: 50px;
+            background-color: var(--green);
+            clip-path: polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%);
+        }
+        
+        .pixel-art.bottom-right {
+            bottom: 50px;
+            right: 20px;
+            width: 50px;
+            height: 50px;
+            background-color: var(--secondary);
+            clip-path: polygon(0% 0%, 0% 75%, 50% 75%, 25% 100%, 25% 75%, 100% 75%, 100% 0%);
+        }
+        
+        .checkmark {
+            color: var(--green);
+            margin-right: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="pixel-art top-left"></div>
+        <div class="pixel-art bottom-right"></div>
+        
+        <header>
+            <h1>ACCESSIBILITY STATEMENT</h1>
+            <p class="highlight">Chickens VS Zombies</p>
+        </header>
+        
+        <div class="section">
+            <p>At Chickanuck, we are committed to creating gaming experiences that are inclusive, intuitive, and accessible for everyone. Whether you're defending the world from zombies or evolving your heroic chicken, we want all players to enjoy Chickens VS Zombies regardless of ability, preferences, or the technology they use.</p>
+        </div>
+        
+        <hr class="pixel-divider">
+        
+        <div class="section">
+            <h2>Our Commitment to Accessibility</h2>
+            <p>Accessibility isn't an afterthought — it's woven into every stage of our development process. We believe everyone should have equal access to play, discover, and engage with our content, including users who rely on assistive technologies or who face visual, auditory, motor, or cognitive challenges.</p>
+        </div>
+        
+        <div class="section">
+            <h2>Steps We Take to Ensure Accessibility</h2>
+            <p>To maintain and improve accessibility across our mobile game and online platforms, we follow a proactive and collaborative approach that includes:</p>
+            <ul>
+                <li><span class="highlight">Accessibility as a Core Value</span> – Our design and development teams are trained to prioritize inclusion from the start.</li>
+                <li><span class="highlight">Inclusive Development Standards</span> – Accessibility requirements are built into our mobile UX and gameplay mechanics from the planning phase.</li>
+                <li><span class="highlight">Vendor & Tech Selection</span> – We evaluate third-party tools, engines, and SDKs for accessibility compatibility.</li>
+                <li><span class="highlight">App Accessibility Reviews</span> – We conduct usability testing with accessibility in mind across devices and operating systems.</li>
+                <li><span class="highlight">Keyboard & Screen Reader Testing</span> – We ensure game menus and critical UI elements are navigable by screen readers and accessible gestures.</li>
+                <li><span class="highlight">Cross-Platform Support</span> – Accessibility practices extend to both Android and iOS builds.</li>
+                <li><span class="highlight">Ongoing Staff Training</span> – Our team regularly updates their knowledge of inclusive design practices and evolving accessibility standards.</li>
+            </ul>
+        </div>
+        
+        <div class="section">
+            <h2>Standards We Strive to Meet</h2>
+            <p>We aim to align with WCAG 2.1 Level AA standards and apply similar principles within mobile environments (including native guidelines from Android and iOS) to ensure our game interfaces are:</p>
+            
+            <div class="commitment-grid">
+                <div class="commitment-card">
+                    <h4>Perceivable</h4>
+                    <p>Visual clarity, contrast, and alternate cues for audio where possible.</p>
+                </div>
+                <div class="commitment-card">
+                    <h4>Operable</h4>
+                    <p>Tap targets, logical navigation, and support for assistive gestures.</p>
+                </div>
+                <div class="commitment-card">
+                    <h4>Understandable</h4>
+                    <p>Intuitive interface layout, language, and feedback mechanisms.</p>
+                </div>
+                <div class="commitment-card">
+                    <h4>Robust</h4>
+                    <p>Compatibility with evolving assistive technologies and system accessibility settings.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>Current Conformance Status</h2>
+            <div class="conformance-badge">
+                <span class="checkmark">✅</span> Substantially Conformant
+            </div>
+            <p>Most key features and user experiences in Chickens VS Zombies are designed to be accessible and align with WCAG 2.1 Level AA where applicable in a mobile context. We are aware of a few ongoing areas for improvement and are actively working to address them.</p>
+        </div>
+        
+        <div class="section">
+            <h2>Feedback & Support</h2>
+            <p>If you experience any accessibility-related issues while playing Chickens VS Zombies, we want to know. We're here to help and improve your experience.</p>
+            <p class="highlight">📧 Email: [Insert contact email]</p>
+            <p class="highlight">📞 Phone (Support via Email): [Insert phone if applicable]</p>
+            <p>We aim to respond within 3 business days and resolve issues promptly.</p>
+        </div>
+        
+        <div class="section">
+            <h2>Our Ongoing Commitment</h2>
+            <p>We pledge to:</p>
+            <ul>
+                <li>Monitor emerging accessibility standards and regulations</li>
+                <li>Implement new accessibility improvements in future updates</li>
+                <li>Promote inclusive design thinking across our teams</li>
+                <li>Listen actively to our community's feedback</li>
+            </ul>
+            <p>This statement is reviewed annually or as major updates are made to the game or our services.</p>
+        </div>
+        
+        <footer>
+            <p>© 2023 Chickanuck. All rights reserved.</p>
+            <p>Last updated: [Insert date]</p>
+        </footer>
+    </div>
+</body>
+</html>

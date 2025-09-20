@@ -1,0 +1,320 @@
+@media screen and (max-width: 1200px) {
+  .container .about,
+  .container .features,
+  .container header,
+  .container footer,
+  .container .review,
+  .container .downloads,
+  .container .landing-pages {
+    padding: 20px 30px;
+  }
+  .container .features {
+    padding-top: 100px;
+    padding-bottom: 100px;
+  }
+  .container .title h3 {
+    font-size: 40px;
+  }
+  .container .title p {
+    font-size: 16px;
+  }
+  .container .downloads .download a .icon {
+    width: 60px;
+    height: 60px;
+  }
+  .container .downloads .download a .icon svg {
+    width: 30px;
+    height: 30px;
+  }
+  .container .features .feature-list .feature {
+    width: 170px;
+  }
+  .container .features .feature-list .feature .feature-title {
+    font-size: 18px;
+  }
+  .container .features .feature-list .feature p {
+    font-size: 14px;
+  }
+  .container .about .content h3 {
+    font-size: 35px;
+  }
+  .container .about .content span {
+    font-size: 18px;
+  }
+  .container .about .content p {
+    font-size: 16px;
+    width: unset;
+  }
+  .container .about .content button {
+    font-size: 16px;
+  }
+  .container .landing-pages .game-logo img {
+    width: 400px;
+  }
+  .container .landing-pages .game-logo p {
+    font-size: 16px;
+    width: 90%;
+    margin: auto;
+  }
+  .container .landing-pages .game-logo button {
+    width: 200px;
+    padding: 8px;
+  }
+  .container header .logo img {
+    width: 80px;
+  }
+  .container header ul {
+    gap: 10px;
+  }
+  .container header ul li a span {
+    font-size: 16px;
+  }
+  .container header ul li a svg {
+    width: 16px;
+    height: 16px;
+  }
+  .container header button {
+    font-size: 16px;
+    padding: 5px 10px;
+    width: auto;
+  }
+  .container header h1 {
+    font-size: 25px;
+  }
+  .container footer,
+  .container .downloads,
+  .container .review,
+  .container .features {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+}
+@media screen and (max-width: 950px) {
+  .container header,
+  .container .landing-pages,
+  .container .about,
+  .container .review,
+  .container footer,
+  .container .features {
+    padding: 20px 30px;
+  }
+  .container .features {
+    padding-bottom: 50px;
+    padding-top: 50px;
+  }
+  .container footer {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 50px;
+  }
+  .container footer .bottom {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .container header ul {
+    gap: 8px;
+  }
+  .container header ul li a {
+    gap: 5px;
+  }
+  .container header ul li a span {
+    font-size: 15px;
+  }
+  .container header ul li a svg {
+    width: 15px;
+    height: 15px;
+  }
+  .container header button {
+    font-size: 15px;
+    padding: 4px 8px;
+  }
+  .container header h1 {
+    font-size: 22px;
+  }
+}
+@media screen and (max-width: 767px) {
+  .watch-trailer video {
+    width: 90%;
+  }
+  .container .about,
+  .container .features,
+  .container header,
+  .container footer,
+  .container .downloads,
+  .container .review,
+  .container .landing-pages {
+    padding: 15px 20px;
+  }
+  .container footer {
+    padding-top: 0;
+    padding-bottom: 50px;
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 50px;
+  }
+  .container footer .bottom {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .container footer .bottom .link a {
+    font-size: 14px;
+  }
+  .container footer .bottom p {
+    font-size: 14px;
+  }
+  .container footer .top .left img.logoimage {
+    margin: auto;
+    text-align: center;
+  }
+  .container footer .top .left p {
+    width: 100%;
+    text-align: center;
+  }
+  .container .downloads,
+  .container .review {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+  .container .features {
+    padding-bottom: 50px;
+    padding-top: 50px;
+  }
+  .container .features .feature-list .feature {
+    width: 300px;
+  }
+  .container .about.about2,
+  .container .about {
+    background-size: cover;
+    background-position: center;
+    height: auto;
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+  .container .about.about2 .content,
+  .container .about .content {
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+  }
+  .container .about.about2 .content h3,
+  .container .about .content h3 {
+    font-size: 30px;
+  }
+  .container .about.about2 .content p,
+  .container .about .content p {
+    font-size: 14px;
+  }
+  .container .about.about2 .content button,
+  .container .about .content button {
+    font-size: 14px;
+  }
+  .container header {
+    height: auto;
+  }
+  .container header ul li:last-child {
+    display: none;
+  }
+  .container header .logo img {
+    width: 100px;
+  }
+  .container .landing-pages .game-logo p {
+    font-size: 15px;
+  }
+  .container .landing-pages .game-logo img {
+    width: 250px;
+    height: auto;
+  }
+  .container .landing-pages .game-logo button {
+    width: auto;
+    padding: 5px 15px;
+  }
+}
+@media screen and (max-width: 690px) {
+  .container .features .feature-list .feature {
+    width: 100%;
+  }
+  .container .features .feature-list .feature .feature-image {
+    height: 200px;
+  }
+  .container header ul {
+    background-color: rgba(50, 88, 118, 0.8588235294);
+    position: fixed;
+    flex-direction: column;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    transform: translateY(-100%);
+    pointer-events: none;
+    -webkit-user-select: none;
+       -moz-user-select: none;
+            user-select: none;
+    transition: all 500ms ease 0s;
+  }
+  .container header ul.active {
+    transform: translateY(0);
+    pointer-events: unset;
+    -webkit-user-select: unset;
+       -moz-user-select: unset;
+            user-select: unset;
+  }
+  .container header .hamburger {
+    cursor: pointer;
+    z-index: 9;
+    display: flex;
+    width: 28px;
+    height: 28px;
+    flex-direction: column;
+    justify-content: space-evenly;
+  }
+  .container header .hamburger span {
+    flex-basis: 5px;
+    width: 100%;
+    height: 3px;
+    background-color: white;
+    border-radius: 30px;
+    pointer-events: none;
+    -webkit-user-select: none;
+       -moz-user-select: none;
+            user-select: none;
+    transition: all 200ms ease 0s;
+  }
+  .container header .hamburger span:first-child.active {
+    transform-origin: 0px 7px;
+    transform: rotate(30deg);
+  }
+  .container header .hamburger span:nth-child(2).active {
+    transform: scale(0);
+  }
+  .container header .hamburger span:last-child.active {
+    transform-origin: -2px -3px;
+    transform: rotate(-30deg);
+  }
+}
+@media screen and (max-width: 550px) {
+  .container .downloads {
+    height: auto;
+  }
+  .container .downloads .download {
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    display: grid;
+    grid-template-areas: "img img" "btn1 btn2";
+  }
+  .container .downloads .download a:first-child {
+    grid-area: btn1;
+    justify-self: center;
+  }
+  .container .downloads .download a:last-child {
+    grid-area: btn2;
+    justify-self: center;
+  }
+  .container .downloads .download-img {
+    grid-area: img;
+  }
+  .container .downloads .download-img {
+    width: 100%;
+  }
+}/*# sourceMappingURL=mobile.css.map */

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chickanuck - Terms and Conditions</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+        
+        :root {
+            --primary: #ff6b6b;
+            --secondary: #4ecdc4;
+            --dark: #292f36;
+            --light: #f7fff7;
+            --accent: #ffe66d;
+        }
+        
+        body {
+            background-color: var(--dark);
+            color: var(--light);
+            font-family: 'Press Start 2P', cursive;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(78, 205, 196, 0.1) 0%, transparent 20%),
+                radial-gradient(circle at 90% 80%, rgba(255, 107, 107, 0.1) 0%, transparent 20%);
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .container::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            position: relative;
+        }
+        
+        h1 {
+            color: var(--accent);
+            font-size: 2rem;
+            margin-bottom: 10px;
+            text-shadow: 3px 3px 0 var(--primary);
+        }
+        
+        h2 {
+            color: var(--secondary);
+            font-size: 1.3rem;
+            margin-top: 30px;
+            border-bottom: 2px dashed var(--secondary);
+            padding-bottom: 5px;
+        }
+        
+        h3 {
+            color: var(--primary);
+            font-size: 1rem;
+            margin-top: 20px;
+        }
+        
+        p, li {
+            font-size: 0.8rem;
+            margin-bottom: 15px;
+        }
+        
+        ul {
+            padding-left: 20px;
+        }
+        
+        li {
+            margin-bottom: 10px;
+        }
+        
+        .highlight {
+            color: var(--accent);
+        }
+        
+        .section {
+            background-color: rgba(41, 47, 54, 0.7);
+            border: 1px solid rgba(78, 205, 196, 0.3);
+            border-radius: 5px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        
+        .section:hover {
+            border-color: var(--primary);
+            transition: border-color 0.3s ease;
+        }
+        
+        .pixel-divider {
+            height: 8px;
+            background: repeating-linear-gradient(
+                45deg,
+                var(--primary),
+                var(--primary) 2px,
+                var(--secondary) 2px,
+                var(--secondary) 4px
+            );
+            margin: 20px 0;
+            border: none;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.7rem;
+            color: rgba(247, 255, 247, 0.6);
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.5rem;
+            }
+            
+            h2 {
+                font-size: 1.1rem;
+            }
+            
+            .container {
+                padding: 15px;
+            }
+        }
+        
+        /* Pixel art decoration */
+        .pixel-art {
+            position: absolute;
+            opacity: 0.1;
+            z-index: -1;
+        }
+        
+        .pixel-art.top-left {
+            top: 50px;
+            left: 20px;
+            width: 50px;
+            height: 50px;
+            background-color: var(--primary);
+            clip-path: polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%);
+        }
+        
+        .pixel-art.bottom-right {
+            bottom: 50px;
+            right: 20px;
+            width: 50px;
+            height: 50px;
+            background-color: var(--secondary);
+            clip-path: polygon(0% 0%, 0% 75%, 50% 75%, 25% 100%, 25% 75%, 100% 75%, 100% 0%);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="pixel-art top-left"></div>
+        <div class="pixel-art bottom-right"></div>
+        
+        <header>
+            <h1>TERMS AND CONDITIONS</h1>
+            <p class="highlight">Chickens VS Zombies</p>
+        </header>
+        
+        <div class="section">
+            <p>Please read these Terms and Conditions ("Terms") carefully before accessing or using our platform. These Terms form a legally binding agreement between Chickanuck ("we", "us", or "our") and you ("User", "you").</p>
+        </div>
+        
+        <hr class="pixel-divider">
+        
+        <div class="section">
+            <h2>1. Interpretation and Key Terms</h2>
+            
+            <h3>1.1 Terminology Usage</h3>
+            <p>Capitalized terms in this document carry specific meanings and apply equally in both singular and plural forms.</p>
+            
+            <h3>1.2 Definitions</h3>
+            <ul>
+                <li><span class="highlight">Affiliate:</span> Any entity that controls, is controlled by, or is under common control with a party (ownership or voting rights ≥ 50%).</li>
+                <li><span class="highlight">Jurisdiction:</span> The legal authority governing these Terms—Australian Capital Territory, Australia.</li>
+                <li><span class="highlight">Company:</span> Refers to Chickanuck, the provider of the Service.</li>
+                <li><span class="highlight">Device:</span> Any hardware (e.g., smartphone, tablet, desktop) used to access our Service.</li>
+                <li><span class="highlight">Service:</span> The Chickens VS Zombies game, our website, and any related services or content.</li>
+                <li><span class="highlight">Terms:</span> This legally binding agreement.</li>
+                <li><span class="highlight">Third-party Social Media Service:</span> Any non-Chickanuck external platform or tool accessed via our Service.</li>
+                <li><span class="highlight">Website:</span> Our official site, accessible at [Insert URL].</li>
+                <li><span class="highlight">User/You:</span> Any individual or entity using or accessing the Service.</li>
+            </ul>
+        </div>
+        
+        <div class="section">
+            <h2>2. User Acknowledgment</h2>
+            <p>By accessing or using our Service, you confirm that you:</p>
+            <ul>
+                <li>Have read, understood, and agree to be bound by these Terms.</li>
+                <li>Are at least 18 years of age.</li>
+                <li>Accept our Privacy Policy which forms part of this agreement.</li>
+            </ul>
+            <p>If you do not agree with these Terms, you must not use the Service.</p>
+        </div>
+        
+        <!-- Continue with the rest of your sections following the same pattern -->
+        <!-- I've shown the first two sections as an example -->
+        
+        <div class="section">
+            <h2>3. External Links</h2>
+            <p>Our Service may link to third-party websites not operated or controlled by us. We are not responsible for their content, policies, or practices. Accessing those sites is at your own risk, and we recommend reviewing their respective terms.</p>
+        </div>
+        
+        <div class="section">
+            <h2>4. Account Suspension or Termination</h2>
+            <p>We reserve the right to suspend or terminate your access without notice if you:</p>
+            <ul>
+                <li>Violate these Terms</li>
+                <li>Engage in fraudulent or abusive behavior</li>
+                <li>Compromise the security or integrity of the Service</li>
+            </ul>
+            <p>Upon termination, your access to the Service will cease immediately.</p>
+        </div>
+        
+        <div class="section">
+            <h2>5. Liability Disclaimer</h2>
+            <p>To the fullest extent allowed by law:</p>
+            <ul>
+                <li>Our total liability shall not exceed $100 USD or the amount you paid to us, whichever is greater.</li>
+                <li>We are not liable for indirect, incidental, or consequential damages, including data loss or loss of profits.</li>
+                <li>Some jurisdictions may not allow these limitations—where applicable, we comply with local laws.</li>
+            </ul>
+        </div>
+        
+        <div class="section">
+            <h2>6. Disclaimer of Warranties</h2>
+            <p>The Service is provided "AS IS" and "AS AVAILABLE" without any warranties or guarantees. We do not warrant:</p>
+            <ul>
+                <li>Uninterrupted or error-free service</li>
+                <li>Accuracy or reliability of content</li>
+                <li>That the Service will be free from viruses or harmful components</li>
+            </ul>
+            <p>Certain legal jurisdictions may not permit the exclusion of certain warranties.</p>
+        </div>
+        
+        <div class="section">
+            <h2>7. Legal Jurisdiction</h2>
+            <p>These Terms shall be governed by and construed in accordance with the laws of the Australian Capital Territory, excluding its conflict-of-law rules.</p>
+        </div>
+        
+        <div class="section">
+            <h2>8. Conflict Resolution</h2>
+            <p>In case of disputes, you agree to attempt an informal resolution by contacting us before pursuing any formal legal actions.</p>
+        </div>
+        
+        <div class="section">
+            <h2>9. Rights of EU Residents</h2>
+            <p>If you reside in the European Union, these Terms do not override your statutory consumer rights under applicable EU law.</p>
+        </div>
+        
+        <div class="section">
+            <h2>10. U.S. Regulatory Compliance</h2>
+            <p>You represent and warrant that:</p>
+            <ul>
+                <li>You are not located in a country subject to a U.S. Government embargo, and</li>
+                <li>You are not listed on any U.S. Government denied-party lists.</li>
+            </ul>
+        </div>
+        
+        <div class="section">
+            <h2>11. Enforceability and Waivers</h2>
+            
+            <h3>11.1 Severability</h3>
+            <p>If any part of these Terms is deemed invalid or unenforceable, the remainder will remain fully effective and enforceable.</p>
+            
+            <h3>11.2 No Waiver</h3>
+            <p>Failure by us to enforce any part of these Terms does not constitute a waiver of our right to enforce them later.</p>
+        </div>
+        
+        <div class="section">
+            <h2>12. Language of Record</h2>
+            <p>These Terms may be translated for your convenience. In the case of conflict, the English version prevails.</p>
+        </div>
+        
+        <div class="section">
+            <h2>13. Amendments</h2>
+            <p>We may update these Terms from time to time. If material changes occur, we will:</p>
+            <ul>
+                <li>Provide notice at least 30 days in advance, via email or in-app notification.</li>
+                <li>Post the updated Terms on our website or platform.</li>
+            </ul>
+            <p>Your continued use of the Service after updates means you accept the revised Terms.</p>
+        </div>
+        
+        <div class="section">
+            <h2>14. Contact Information</h2>
+            <p>If you have questions, comments, or concerns about these Terms:</p>
+            <p class="highlight">📧 Email: [Insert official contact email]</p>
+        </div>
+        
+        <footer>
+            <p>© 2023 Chickanuck. All rights reserved.</p>
+            <p>Last updated: [Insert date]</p>
+        </footer>
+    </div>
+</body>
+</html>
